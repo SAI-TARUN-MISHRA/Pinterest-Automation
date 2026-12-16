@@ -2298,3 +2298,13 @@
 [2026-12-16 06:47:38] URL: https://www.amazon.in/dp/B0HMLVJ6SG/?tag=designforyo0e-21 | Pin: FAILED - No Image | Title: Premium Fashion Garment
 [2026-12-16 06:47:58] URL: https://www.amazon.in/dp/B0HH3PNM1R/?tag=designforyo0e-21 | Pin: FAILED - Failed to refresh Pinterest access token: {"code":28,"message":"Refresh token is | Title: GoSriKi Viscose Kurta | Kurta with Pant & Dupatta | Straight Kalamkari Printed Suit | Indian Ethnic Outfit Office Party Wedding Clothing Fashion Premium Traditional Style Look 3 Piece
 [2026-12-16 06:48:14] URL: https://www.amazon.in/dp/B0HD7V6F7G/?tag=designforyo0e-21 | Pin: FAILED - No Image | Title: Premium Fashion Garment
+[2026-12-16 14:45:03] URL: https://www.amazon.in/dp/B0G2SBJB78/?tag=designforyo0e-21 | Pin: FAILED - Failed to refresh Pinterest access token: {"code":28,"message":"Refresh token is | Title: MOKOSH Women’s Silk Embroidered Peplum Kurta Sharara with Dupatta
+[2026-12-16 14:45:36] URL: https://www.amazon.in/dp/B0HLWGXC7G/?tag=designforyo0e-21 | Pin: FAILED - Failed to refresh Pinterest access token: {"code":28,"message":"Refresh token is | Title: KLOSIA Women Printed Anarkali Kurta Pant Set with Dupatta | Kurta Set for Women
+[2026-12-16 14:46:20] URL: https://www.amazon.in/dp/B0F8ZXTST5/?tag=designforyo0e-21 | Pin: FAILED - Failed to refresh Pinterest access token: {"code":28,"message":"Refresh token is | Title: GoSriKi Women's Rayon Viscose Anarkali Printed Kurta with Palazzo & Dupatta
+[2026-12-16 14:47:12] URL: https://www.amazon.in/dp/B07D4DKW7M/?tag=designforyo0e-21 | Pin: FAILED - Failed to refresh Pinterest access token: {"code":28,"message":"Refresh token is | Title: Yash Gallery Women's Cotton Relaxed Fit Anarkali Floral Print Kurta
+[2026-12-16 14:47:29] URL: https://www.amazon.in/dp/B0FPBN5VY7/?tag=designforyo0e-21 | Pin: FAILED - No Image | Title: Premium Fashion Garment
+[2026-12-16 14:47:46] URL: https://www.amazon.in/dp/B0GXKZBMF6/?tag=designforyo0e-21 | Pin: FAILED - No Image | Title: Premium Fashion Garment
+[2026-12-16 14:48:03] URL: https://www.amazon.in/dp/B0HLWQ2FVV/?tag=designforyo0e-21 | Pin: FAILED - Failed to refresh Pinterest access token: {"code":28,"message":"Refresh token is | Title: KLOSIA Women Printed Anarkali Kurta Pant Set with Dupatta | Kurta Set for Women
+[2026-12-16 14:48:19] URL: https://www.amazon.in/dp/B0FPBN46D2/?tag=designforyo0e-21 | Pin: FAILED - No Image | Title: Premium Fashion Garment
+[2026-12-16 14:48:36] URL: https://www.amazon.in/dp/B0H2W32K7L/?tag=designforyo0e-21 | Pin: FAILED - No Image | Title: Premium Fashion Garment
+[2026-12-16 14:48:52] URL: https://www.amazon.in/dp/B0HL96JMB1/?tag=designforyo0e-21 | Pin: FAILED - No Image | Title: Premium Fashion Garment
