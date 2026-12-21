@@ -2398,3 +2398,13 @@
 [2026-12-20 17:56:11] URL: https://www.amazon.in/dp/B0G1TPWWC6/?tag=designforyo0e-21 | Pin: FAILED - No Image | Title: Premium Fashion Garment
 [2026-12-20 17:56:27] URL: https://www.amazon.in/dp/B0CQ8GC7TC/?tag=designforyo0e-21 | Pin: FAILED - No Image | Title: Premium Fashion Garment
 [2026-12-20 17:56:47] URL: https://www.amazon.in/dp/B0GZW34XS2/?tag=designforyo0e-21 | Pin: FAILED - Failed to refresh Pinterest access token: {"code":28,"message":"Refresh token is | Title: Campus Women's Spero Walking Shoes
+[2026-12-21 11:02:01] URL: https://www.amazon.in/dp/B0CNRN1BC4/?tag=designforyo0e-21 | Pin: FAILED - Failed to refresh Pinterest access token: {"code":28,"message":"Refresh token is | Title: 503 - Service Unavailable Error
+[2026-12-21 11:02:10] URL: https://www.amazon.in/dp/B0FL7Q3H3W/?tag=designforyo0e-21 | Pin: FAILED - Failed to refresh Pinterest access token: {"code":28,"message":"Refresh token is | Title: 503 - Service Unavailable Error
+[2026-12-21 11:02:24] URL: https://www.amazon.in/dp/B09ND9N1FT/?tag=designforyo0e-21 | Pin: FAILED - Failed to refresh Pinterest access token: {"code":28,"message":"Refresh token is | Title: 503 - Service Unavailable Error
+[2026-12-21 11:02:38] URL: https://www.amazon.in/dp/B0HJM2NBWC/?tag=designforyo0e-21 | Pin: FAILED - Failed to refresh Pinterest access token: {"code":28,"message":"Refresh token is | Title: 503 - Service Unavailable Error
+[2026-12-21 11:02:53] URL: https://www.amazon.in/dp/B0HSJ5VQFG/?tag=designforyo0e-21 | Pin: FAILED - Failed to refresh Pinterest access token: {"code":28,"message":"Refresh token is | Title: 503 - Service Unavailable Error
+[2026-12-21 11:03:03] URL: https://www.amazon.in/dp/B09RBH5Y59/?tag=designforyo0e-21 | Pin: FAILED - Failed to refresh Pinterest access token: {"code":28,"message":"Refresh token is | Title: 503 - Service Unavailable Error
+[2026-12-21 11:03:16] URL: https://www.amazon.in/dp/B0HMXCR6N7/?tag=designforyo0e-21 | Pin: FAILED - Failed to refresh Pinterest access token: {"code":28,"message":"Refresh token is | Title: 503 - Service Unavailable Error
+[2026-12-21 11:03:42] URL: https://www.amazon.in/dp/B0HSTYKRKQ/?tag=designforyo0e-21 | Pin: FAILED - Failed to refresh Pinterest access token: {"code":28,"message":"Refresh token is | Title: 503 - Service Unavailable Error
+[2026-12-21 11:03:55] URL: https://www.amazon.in/dp/B0H9HTN4QH/?tag=designforyo0e-21 | Pin: FAILED - Failed to refresh Pinterest access token: {"code":28,"message":"Refresh token is | Title: 503 - Service Unavailable Error
+[2026-12-21 11:04:04] URL: https://www.amazon.in/dp/B0GT1GD6LD/?tag=designforyo0e-21 | Pin: FAILED - Failed to refresh Pinterest access token: {"code":28,"message":"Refresh token is | Title: 503 - Service Unavailable Error
